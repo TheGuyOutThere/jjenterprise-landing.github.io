@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>J & J Enterprise — Coming Soon</title>
+  <meta name="description" content="J & J Enterprise — Trading · Investment · Crypto · 1:1 Education">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --gold:#D4AF37;
+      --gold-soft:#bfa64b;
+      --bg:#0a0a0a;
+      --text:#e9e6df;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      background:radial-gradient(1200px 1200px at 50% 0%, #111 0%, var(--bg) 45%, #000 100%);
+      color:var(--text);
+      font-family: 'Cinzel', serif;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:32px;
+    }
+    .card{
+      width:min(900px, 92vw);
+      border:1px solid #1c1c1c;
+      border-radius:20px;
+      padding:38px 32px 32px;
+      background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.2));
+      box-shadow:0 10px 40px rgba(0,0,0,0.45), inset 0 0 0 1px rgba(255,255,255,0.03);
+      text-align:center;
+    }
+    .logo{
+      display:inline-flex;
+      align-items:center;
+      gap:14px;
+      margin-bottom:8px;
+      color:var(--gold);
+    }
+    .logo svg{
+      width:44px;height:44px;filter: drop-shadow(0 0 6px rgba(212,175,55,0.25));
+    }
+    h1{
+      font-weight:700;
+      font-size:clamp(24px, 4vw, 36px);
+      letter-spacing:0.04em;
+      margin:0 0 6px;
+      color:var(--gold);
+      text-transform:uppercase;
+    }
+    .tagline{
+      margin:2px 0 18px;
+      font-weight:600;
+      color:var(--gold-soft);
+      letter-spacing:0.06em;
+    }
+    .divider{height:1px;background:linear-gradient(90deg, transparent, #323232, transparent); margin:18px auto 24px; width:86%}
+    .soon{
+      font-size:clamp(18px, 3.2vw, 22px);
+      margin:0 0 8px;
+      color:var(--text);
+    }
+    .pill{
+      display:inline-block;
+      margin-top:10px;
+      padding:10px 16px;
+      border:1px solid #2a2a2a;
+      border-radius:999px;
+      color:var(--gold);
+      text-decoration:none;
+      transition: all .2s ease;
+    }
+    .pill:hover{border-color:var(--gold-soft); transform: translateY(-1px);}
+    .quote{
+      margin:26px auto 0;
+      width:min(760px, 90%);
+      color:var(--gold);
+      line-height:1.4;
+      letter-spacing:0.02em;
+      font-size:clamp(16px, 2.8vw, 20px);
+    }
+    .author{
+      color:var(--gold-soft);
+      font-style:italic;
+      margin-top:6px;
+      font-size:clamp(14px, 2.3vw, 18px);
+    }
+    footer{
+      margin-top:26px;
+      color:#8f8f8f;
+      font-size:12px;
+      letter-spacing:.05em;
+    }
+    .contact{
+      margin-top:6px;
+      color:var(--gold);
+      text-decoration:none;
+      display:inline-block;
+    }
+  </style>
+</head>
+<body>
+  <main class="card" role="main">
+    <div class="logo" aria-label="J & J Enterprise">
+      <!-- Minimal gold lotus/arrow mark (inline SVG so no external assets needed) -->
+      <svg viewBox="0 0 64 64" aria-hidden="true">
+        <g fill="none" stroke="currentColor" stroke-width="3">
+          <circle cx="28" cy="28" r="20"></circle>
+          <path d="M12 44 L12 52 L52 52"></path>
+          <path d="M16 36 L28 24 L36 30 L46 18" stroke-linecap="round" stroke-linejoin="round"></path>
+          <path d="M46 18 L46 26 L54 18 L46 18 Z" fill="currentColor" stroke="none"></path>
+        </g>
+      </svg>
+      <h1>J & J Enterprise</h1>
+    </div>
+    <div class="tagline">Trading · Investment · Crypto · 1:1 Education</div>
+    <div class="divider"></div>
+    <p class="soon">🚀 Portfolio & Services Coming Soon</p>
+    <a class="pill contact" href="mailto:J-J_Enterprise@outlook.com" aria-label="Email J & J Enterprise">📩 Contact: J-J_Enterprise@outlook.com</a>
+    <div class="quote">
+      A MAN’S WORTH IS NO GREATER THAN THE WORTH OF HIS AMBITIONS.
+      <div class="author">– Marcus Aurelius</div>
+    </div>
+    <footer>© 2025 J & J Enterprise. All Rights Reserved.</footer>
+  </main>
+</body>
+</html>
